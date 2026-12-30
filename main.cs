@@ -8,6 +8,6 @@ class Program
 
         Console.WriteLine("Welcome to GitKraken");
 
-        Console.WriteLine("Learning Git is fun!");
+        Console.WriteLine("Learning Git is fun! ggfg");
     }
 }
